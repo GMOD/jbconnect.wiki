@@ -1,5 +1,3 @@
-# Plugin Architecture
-
 JBrowse server provides a standard mechanism for extending the function of the server through a plugin architecture that leverages sails framework.
 
 ## Theory of Operation
