@@ -8,11 +8,6 @@ The goals of the JBrowse server is to provide a server-side processing framework
 ## Implementation
 In addition to having many of the benefits of sails, it incorporate [Kue](https://www.npmjs.com/package/kue) as it's job queue framework.
 
-## Models
-
-## REST API
-
-
 
 
 
