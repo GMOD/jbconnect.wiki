@@ -8,7 +8,7 @@ The goals of the JBrowse server is to provide a server-side processing framework
 [JBlast](https://github.com/GMOD/jblast) is a model plugin for JBrowse Server, implementing both server and client-side plugins and integrating with Galaxy.
 
 ## Implementation
-In addition to having many of the benefits of sails, it incorporate [Kue](https://www.npmjs.com/package/kue) as it's job queue framework.
+In addition to having many of the benefits of sails, JBrowse Server incorporate [Kue](https://www.npmjs.com/package/kue) as it's job queue framework.
 
 
 
