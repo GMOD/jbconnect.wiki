@@ -1,7 +1,7 @@
 JBrowse server provides a standard mechanism for extending the function of the server through a plugin architecture that leverages sails framework.
 
 ## Theory of Operation
-Server plugins are implemented as Sails [Project Hooks](http://sailsjs.org/documentation/concepts/extending-sails/hooks/project-hooks). Normally, project hooks reside in the api/hooks directory of the server.  In our model, the hook is packaged together with the client-side plugin, which resides in the jbrowse/plugins directory, under a directory called hooks.
+Server plugins are implemented as Sails [Project Hooks](http://sailsjs.org/documentation/concepts/extending-sails/hooks/project-hooks). Normally, project hooks reside in the api/hooks directory of the sails app (the server).  In our model, the hook is packaged together with the client-side plugin, which resides in the jbrowse/plugins directory, under a directory called hooks.
 
 ```
 /jbrowse
